@@ -3,123 +3,424 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CAP AVENTURE - Guide en Casamance</title>
+<title>Cap Aventure — Ibou Khalil, guide local en Casamance</title>
+<meta name="description" content="Excursions privées en Casamance avec Ibou Khalil : les 3 îles, îles oubliées, audience chez le Roi d'Oussouye. Ziguinchor · Cap Skirring. Réservation WhatsApp.">
+<meta name="theme-color" content="#07130d">
+<meta property="og:title" content="Cap Aventure — Guide local en Casamance">
+<meta property="og:description" content="Îles, pirogues, traditions diolas et audience chez le Roi d'Oussouye. 7 ans d'expérience.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="photo-quad-plage.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
-body { background:#fff8ec; color:#222; line-height:1.6; }
-header { background:#0a7a42; color:white; padding:20px 15px; text-align:center; }
-header h1 { font-size:38px; letter-spacing:2px; }
-.lang { margin-top:12px; }
-.lang button { background:white; color:#0a7a42; border:none; padding:8px 16px; margin:0 3px; border-radius:20px; font-weight:bold; cursor:pointer; }
-.lang button.active { background:#ff7a00; color:white; }
-.hero { text-align:center; padding:20px 15px; }
-.hero img { width:100%; max-width:800px; border-radius:15px; }
-.btn { display:inline-block; background:#25D366; color:white; padding:15px 25px; border-radius:50px; text-decoration:none; font-weight:bold; font-size:18px; margin:10px 5px; }
-.btn-orange { background:#ff7a00; }
-section { max-width:800px; margin:0 auto; padding:20px 15px; }
-.card { background:white; border-radius:15px; padding:20px; margin-bottom:20px; box-shadow:0 2px 10px rgba(0,0,0,0.08); }
-.card h2 { color:#0a7a42; margin-bottom:10px; }
-.price { background:#fff3d6; padding:12px; border-radius:10px; font-weight:bold; margin-top:10px; }
-.gallery { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-.gallery img { width:100%; border-radius:12px; height:180px; object-fit:cover; }
-footer { background:#111; color:white; text-align:center; padding:25px 15px; }
-.social a { color:white; margin:0 10px; text-decoration:none; font-weight:bold; }
+:root{
+  --ink:#07130d; --forest:#0c3b26; --green:#0a7a42; --orange:#ff7a00; --sand:#fff8ec; --gold:#f2c46b;
+  --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.14);
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--ink);color:#eef3ee;font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:var(--orange)}
+h1,h2,h3{font-family:var(--serif);line-height:1.02;font-weight:800}
+h2{font-size:clamp(34px,5.4vw,64px);margin:12px 0 18px}
+.lead{color:#b9c9bd;font-size:clamp(16px,1.6vw,19px);max-width:620px}
+section{padding:clamp(70px,10vw,130px) 0;position:relative}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:14px 0;transition:.35s}
+nav.solid{background:rgba(7,19,13,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:var(--serif);font-weight:900;font-size:22px;letter-spacing:.04em;white-space:nowrap}@media(max-width:480px){.logo{font-size:16px}.btn.sm{padding:9px 16px}}
+.logo b{color:var(--orange)}
+.links{display:flex;gap:26px;font-size:14px;font-weight:500;color:#dfe8e0}
+.links a:hover{color:var(--orange)}
+.right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;background:rgba(255,255,255,.1);border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{background:none;border:0;color:#fff;font:600 12px var(--sans);padding:6px 11px;border-radius:99px;cursor:pointer;letter-spacing:.05em}
+.lang button.on{background:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-weight:700;padding:15px 28px;border-radius:99px;font-size:16px;transition:.25s;border:0;cursor:pointer;box-shadow:0 10px 30px -8px rgba(255,122,0,.6)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 36px -8px rgba(255,122,0,.75)}
+.btn.wa{background:#25D366;box-shadow:0 10px 30px -8px rgba(37,211,102,.55)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.5);box-shadow:none}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
+.btn.sm{padding:10px 20px;font-size:14px}
+@media(max-width:860px){.links{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0;overflow:hidden;background:radial-gradient(120% 90% at 70% 20%,#1d7a4d 0,#0c3b26 45%,#07130d 100%)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 22s ease-out both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,19,13,.55) 0,rgba(7,19,13,.05) 30%,rgba(7,19,13,.55) 65%,var(--ink) 100%)}
+.hero .in{position:relative;z-index:2;padding:120px 0 70px;width:min(1180px,100% - 40px)}
+.hero h1{font-size:clamp(56px,11vw,160px);letter-spacing:-.02em;margin:14px 0 18px}
+.hero h1 span{color:var(--orange);display:block;font-style:italic;font-weight:600;font-size:.34em;letter-spacing:0;margin-top:10px}
+.hero p.lead{color:#e6efe7;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:56px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;backdrop-filter:blur(10px)}
+.stats div{background:rgba(7,19,13,.55);padding:22px 20px}
+.stats strong{display:block;font:900 clamp(30px,4vw,48px)/1 var(--serif);color:var(--gold)}
+.stats span{font-size:13px;color:#b9c9bd}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;margin-top:36px}.scroll{display:none}.fab{width:54px;height:54px}}
+.scroll{position:absolute;right:28px;bottom:28px;z-index:3;writing-mode:vertical-rl;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#cfe0d3}
+
+/* MARQUEE */
+.marquee{background:var(--orange);color:#fff;overflow:hidden;padding:16px 0;transform:rotate(-1.2deg);margin:0 -10px}
+.marquee div{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:mq 34s linear infinite;font:800 20px var(--serif);letter-spacing:.04em}
+.marquee i{opacity:.6;font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ABOUT */
+.about .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.ph{position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(135deg,var(--forest),#134d33 55%,#a55a12);aspect-ratio:4/5}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.tag::after{content:attr(data-tag);position:absolute;left:18px;bottom:18px;background:rgba(7,19,13,.7);backdrop-filter:blur(8px);padding:8px 16px;border-radius:99px;font-size:13px;font-weight:600}
+.facts{display:grid;gap:14px;margin-top:30px}
+.fact{display:flex;gap:16px;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.fact b{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.fact em{font-style:normal;font-size:26px;line-height:1}
+@media(max-width:860px){.about .grid{grid-template-columns:1fr}.ph{aspect-ratio:4/3}}
+
+/* TOURS */
+.tours{background:linear-gradient(180deg,var(--ink),#0a1f15 50%,var(--ink))}
+.tour{display:grid;grid-template-columns:120px 1fr 340px;gap:clamp(20px,3vw,44px);padding:38px 0;border-top:1px solid var(--line);align-items:start}
+.tour:last-of-type{border-bottom:1px solid var(--line)}
+.num{font:900 clamp(60px,8vw,110px)/.85 var(--serif);color:transparent;-webkit-text-stroke:1.5px var(--orange)}
+.tour h3{font-size:clamp(28px,3.4vw,44px);margin-bottom:10px}
+.badge{display:inline-block;background:rgba(10,122,66,.35);border:1px solid var(--green);color:#9be3bd;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 13px;border-radius:99px;margin-bottom:16px}
+.tour ul{list-style:none;display:grid;gap:9px;color:#d5e2d8}
+.tour li{padding-left:28px;position:relative}
+.tour li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(255,122,0,.2)}
+.tour li small{color:#8fa697;font-size:14px}
+.price{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:22px;padding:26px}
+.price .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.price .row:last-of-type{border:0}
+.price .who{font-size:13px;color:#b9c9bd}
+.price .eur{font:900 34px/1 var(--serif);color:var(--gold)}
+.price .fc{font-size:13px;color:#b9c9bd;display:block;text-align:right}
+.price .inc{font-size:13px;color:#9be3bd;margin:10px 0 18px}
+.price .btn{width:100%;justify-content:center}
+@media(max-width:980px){.tour{grid-template-columns:1fr}.num{font-size:64px}}
+
+/* VIP */
+.vip{background:radial-gradient(90% 70% at 20% 0,#3a2a0b 0,#120d04 55%,#07130d 100%);overflow:hidden}
+.vip::before{content:"♛";position:absolute;right:-40px;top:40px;font-size:420px;line-height:1;color:rgba(242,196,107,.05);pointer-events:none}
+.vip .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,6vw,84px);align-items:center}
+.vip .eyebrow{color:var(--gold)}
+.vip h2 em{color:var(--gold);font-style:italic}
+.vip .ph{aspect-ratio:3/4;background:linear-gradient(140deg,#5d3f0e,#1b1306);border:1px solid rgba(242,196,107,.45);box-shadow:0 30px 80px -20px rgba(242,196,107,.25)}
+.vip dl{display:grid;gap:12px;margin:26px 0}
+.vip dl div{display:flex;gap:16px;border-bottom:1px solid rgba(242,196,107,.2);padding-bottom:12px}
+.vip dt{min-width:96px;color:var(--gold);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding-top:3px}
+.vip dd{color:#ecdcc0}
+.warn{display:flex;gap:14px;align-items:flex-start;background:rgba(200,30,30,.13);border:1px solid rgba(255,90,90,.45);padding:18px 20px;border-radius:16px;margin:24px 0;color:#ffd6d2}
+.warn i{width:22px;height:22px;flex:none;border-radius:50%;background:#e0332b;margin-top:3px}
+.btn.gold{background:var(--gold);color:#1b1306;box-shadow:0 10px 30px -8px rgba(242,196,107,.6)}
+@media(max-width:860px){.vip .grid{grid-template-columns:1fr}.vip .ph{aspect-ratio:4/3}}
+
+/* ADVENTURES */
+.adv{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:40px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 24px;transition:.3s;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.tile:hover{transform:translateY(-8px);background:rgba(255,122,0,.12);border-color:var(--orange)}
+.tile em{font-style:normal;font-size:40px}
+.tile span{font:700 19px/1.25 var(--serif)}
+
+/* GALLERY */
+.gal{columns:3 260px;column-gap:16px;margin-top:40px}
+.gal figure{break-inside:avoid;margin-bottom:16px;border-radius:20px;overflow:hidden;cursor:zoom-in;background:linear-gradient(135deg,var(--forest),#8a4d10);min-height:200px;position:relative}
+.gal figure:nth-child(2){min-height:300px}
+.gal img{width:100%;transition:transform .7s}
+.gal figure:hover img{transform:scale(1.07)}
+.quote{font:italic 600 clamp(22px,3vw,34px)/1.3 var(--serif);text-align:center;margin-top:50px;color:var(--gold)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:92vh;border-radius:14px}
+
+/* INFO */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.info h3{font-size:22px;margin:10px 0 8px;font-family:var(--serif)}
+.info p{color:#b9c9bd;font-size:15px}
+.info em{font-style:normal;font-size:30px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pay span{border:1px solid var(--line);padding:4px 12px;border-radius:99px;font-size:12px;font-weight:600;color:#fff}
+
+/* FINAL CTA */
+.final{text-align:center;background:radial-gradient(70% 90% at 50% 100%,rgba(255,122,0,.35),transparent 70%),var(--ink)}
+.final h2{font-size:clamp(40px,8vw,104px)}
+.final .lead{margin:0 auto 34px}
+.final .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:34px 0;color:#8fa697;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer .soc{display:flex;gap:22px;font-weight:600;color:#fff}
+footer .soc a:hover{color:var(--orange)}
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.5);animation:pulse 2.4s infinite}
+.fab svg{width:32px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 20px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero .bg,.marquee div,.fab{animation:none}}
 </style>
 </head>
 <body>
 
-<header>
-<h1>CAP AVENTURE</h1>
-<p data-fr="Par Ibou Khalil - Guide local en Casamance" data-en="By Ibou Khalil - Local guide in Casamance" data-es="Por Ibou Khalil - Guía local en Casamance">Par Ibou Khalil - Guide local en Casamance</p>
-<p data-fr="Ziguinchor - Cap Skirring - 7 ans d'expérience" data-en="Ziguinchor - Cap Skirring - 7 years of experience" data-es="Ziguinchor - Cap Skirring - 7 años de experiencia">Ziguinchor - Cap Skirring - 7 ans d'expérience</p>
-<div class="lang">
-<button onclick="setLang('fr')" id="btn-fr" class="active">FR 🇫🇷</button>
-<button onclick="setLang('en')" id="btn-en">EN 🇬🇧</button>
-<button onclick="setLang('es')" id="btn-es">ES 🇪🇸</button>
-</div>
+<nav id="nav"><div class="wrap">
+  <a href="#top" class="logo">CAP <b>AVENTURE</b></a>
+  <div class="links">
+    <a href="#about" data-i="n_about"></a><a href="#visites" data-i="n_tours"></a><a href="#vip" data-i="n_vip"></a><a href="#galerie" data-i="n_gal"></a><a href="#infos" data-i="n_info"></a>
+  </div>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="es">ES</button></div>
+    <a class="btn wa sm" data-wa="hello" target="_blank" rel="noopener" data-i="book_short"></a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="photo-quad-plage.jpeg" alt="" onerror="this.remove()">
+  <div class="wrap in">
+    <div class="eyebrow" data-i="hero_eyebrow"></div>
+    <h1>CAP<br>AVENTURE<span data-i="hero_by"></span></h1>
+    <p class="lead" data-i="hero_lead"></p>
+    <div class="cta">
+      <a class="btn wa" data-wa="hello" target="_blank" rel="noopener">📲 <span data-i="book_wa"></span></a>
+      <a class="btn ghost" href="#visites" data-i="see_tours"></a>
+    </div>
+    <div class="stats">
+      <div><strong data-count="7">7</strong><span data-i="st1"></span></div>
+      <div><strong data-count="3">3</strong><span data-i="st2"></span></div>
+      <div><strong data-count="4">4</strong><span data-i="st3"></span></div>
+      <div><strong>0</strong><span data-i="st4"></span></div>
+    </div>
+  </div>
+  <div class="scroll">Scroll</div>
 </header>
 
-<div class="hero">
-<img src="photo-quad-plage.jpeg" alt="Cap Aventure">
-<br>
-<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20Cap%20Aventure%2C%20je%20veux%20r%C3%A9server">📲 <span data-fr="Réserver sur WhatsApp" data-en="Book on WhatsApp" data-es="Reservar por WhatsApp">Réserver sur WhatsApp</span></a>
-<a class="btn btn-orange" href="#visites"><span data-fr="Voir les visites" data-en="See the tours" data-es="Ver las excursiones">Voir les visites</span></a>
-</div>
+<div style="overflow:hidden;padding:26px 0 6px;margin-top:-26px;position:relative;z-index:5"><div class="marquee" aria-hidden="true"><div id="mq"></div></div></div>
 
-<section>
-<div class="card">
-<h2 data-fr="Qui je suis" data-en="Who I am" data-es="Quién soy">Qui je suis</h2>
-<p data-fr="Je m'appelle Ibou Khalil. Je suis guide à Ziguinchor - Cap Skirring, en Casamance. Ça fait 7 ans que je fais découvrir ma région aux touristes." data-en="My name is Ibou Khalil. I am a guide in Ziguinchor - Cap Skirring, in Casamance. I have been showing tourists my region for 7 years." data-es="Me llamo Ibou Khalil. Soy guía en Ziguinchor - Cap Skirring, en Casamance. Llevo 7 años mostrando mi región a los turistas.">Je m'appelle Ibou Khalil. Je suis guide à Ziguinchor - Cap Skirring, en Casamance. Ça fait 7 ans que je fais découvrir ma région aux touristes.</p>
-<p><b data-fr="Langues :" data-en="Languages:" data-es="Idiomas:">Langues :</b> <span data-fr="Français, Wolof. Je me débrouille en anglais." data-en="French, Wolof. I manage in English." data-es="Francés, Wolof. Me defiendo en inglés.">Français, Wolof. Je me débrouille en anglais.</span></p>
-<p><b data-fr="Clients :" data-en="Clients:" data-es="Clientes:">Clients :</b> <span data-fr="Français, Belges, Anglais, Espagnols. Beaucoup reviennent pour une 2ème visite." data-en="French, Belgian, English, Spanish. Many come back for a 2nd visit." data-es="Franceses, Belgas, Ingleses, Españoles. Muchos vuelven para una 2ª visita.">Français, Belges, Anglais, Espagnols. Beaucoup reviennent pour une 2ème visite.</span></p>
-</div>
+<section class="about" id="about"><div class="wrap grid">
+  <div class="rv ph tag" data-tag="Ibou Khalil · Casamance"><img src="photo-1.jpeg" alt="Ibou Khalil, guide en Casamance" onerror="this.remove()"></div>
+  <div class="rv">
+    <div class="eyebrow" data-i="about_eye"></div>
+    <h2 data-i="about_h"></h2>
+    <p class="lead" data-i="about_p"></p>
+    <div class="facts">
+      <div class="fact"><em>🗣️</em><div><b data-i="lang_l"></b><span data-i="lang_v"></span></div></div>
+      <div class="fact"><em>🌍</em><div><b data-i="cli_l"></b><span data-i="cli_v"></span></div></div>
+      <div class="fact"><em>📍</em><div><b data-i="loc_l"></b><span>Ziguinchor · Cap Skirring · Casamance</span></div></div>
+    </div>
+  </div>
+</div></section>
 
-<div class="card" id="visites">
-<h2 data-fr="🌴 VISITE 1 - Les 3 Îles - Demi-journée" data-en="🌴 TOUR 1 - The 3 Islands - Half day" data-es="🌴 EXCURSIÓN 1 - Las 3 Islas - Medio día">🌴 VISITE 1 - Les 3 Îles - Demi-journée</h2>
-<p>• Île des Tam-Tam<br>• Île au Miel - Wendaye<br>• Île des Féticheurs</p>
-<div class="price">Adulte / Adult / Adulto : 55€ / 36 000 FCFA<br><span data-fr="Enfant :" data-en="Child:" data-es="Niño:">Enfant :</span> 45€ / 29 500 FCFA<br><span data-fr="Inclus : Transport voiture + Pirogue" data-en="Included: Car transport + Pirogue" data-es="Incluido: Transporte en coche + Piragua">Inclus : Transport voiture + Pirogue</span></div>
-<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20je%20veux%20la%20visite%20Les%203%20Iles"><span data-fr="Réserver cette visite" data-en="Book this tour" data-es="Reservar esta excursión">Réserver cette visite</span></a>
-</div>
+<section class="tours" id="visites"><div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="t_eye"></div><h2 data-i="t_h"></h2></div>
 
-<div class="card">
-<h2 data-fr="🏝️ VISITE 2 - Les Îles Oubliées - Journée complète" data-en="🏝️ TOUR 2 - The Forgotten Islands - Full day" data-es="🏝️ EXCURSIÓN 2 - Las Islas Olvidadas - Día completo">🏝️ VISITE 2 - Les Îles Oubliées - Journée complète</h2>
-<p>• Île d'Elinkine, <span data-fr="plus grand port de pêche de Basse Casamance" data-en="biggest fishing port in Lower Casamance" data-es="el puerto pesquero más grande de la Baja Casamance">plus grand port de pêche de Basse Casamance</span><br>• Île des Oiseaux / Bird Island / Isla de los Pájaros<br>• Île Oubliée d'Eloubalire<br>• <span data-fr="Visite chez le Roi d'Oussouye" data-en="Visit to the King of Oussouye" data-es="Visita al Rey de Oussouye">Visite chez le Roi d'Oussouye</span><br>• <span data-fr="Transformation des noix de cajou" data-en="Cashew nut processing" data-es="Transformación de anacardos">Transformation des noix de cajou</span><br>• Île de Carabane, <span data-fr="premier comptoir d'Afrique de l'Ouest" data-en="first trading post in West Africa" data-es="primer mostrador de África Occidental">premier comptoir d'Afrique de l'Ouest</span></p>
-<div class="price">Adulte / Adult / Adulto : 65€ / 42 500 FCFA<br><span data-fr="Adolescent / Enfant :" data-en="Teen / Child:" data-es="Adolescente / Niño:">Adolescent / Enfant :</span> 50€ / 32 500 FCFA<br><span data-fr="Inclus : Manger + Transport voiture + Pirogue" data-en="Included: Food + Car transport + Pirogue" data-es="Incluido: Comida + Transporte en coche + Piragua">Inclus : Manger + Transport voiture + Pirogue</span></div>
-<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20je%20veux%20la%20visite%20Iles%20Oubliees"><span data-fr="Réserver cette visite" data-en="Book this tour" data-es="Reservar esta excursión">Réserver cette visite</span></a>
-</div>
+  <article class="tour rv">
+    <div class="num">01</div>
+    <div>
+      <span class="badge" data-i="t1_dur"></span>
+      <h3 data-i="t1_h"></h3>
+      <ul><li>Île des Tam-Tam</li><li>Île au Miel — Wendaye</li><li>Île des Féticheurs</li></ul>
+    </div>
+    <div class="price">
+      <div class="row"><span class="who" data-i="adult"></span><div><span class="eur">55€</span><span class="fc">36 000 FCFA</span></div></div>
+      <div class="row"><span class="who" data-i="child"></span><div><span class="eur">45€</span><span class="fc">29 500 FCFA</span></div></div>
+      <p class="inc">✓ <span data-i="t1_inc"></span></p>
+      <a class="btn wa" data-wa="t1" target="_blank" rel="noopener" data-i="book_tour"></a>
+    </div>
+  </article>
 
-<div class="card">
-<h2 data-fr="👑 VISITE 3 - VIP - Audience chez le Roi d'Oussouye" data-en="👑 TOUR 3 - VIP - Audience with the King of Oussouye" data-es="👑 EXCURSIÓN 3 - VIP - Audiencia con el Rey de Oussouye">👑 VISITE 3 - VIP - Audience chez le Roi d'Oussouye</h2>
-<img src="photo-roi.jpeg" style="width:100%; border-radius:12px; margin-bottom:10px;">
-<p data-fr="Un moment rare. Audience avec le Roi d'Oussouye, Sibiloumbaye Diédhiou, gardien des traditions Diolas depuis 2000." data-en="A rare moment. Audience with the King of Oussouye, Sibiloumbaye Diédhiou, guardian of Diola traditions since 2000." data-es="Un momento único. Audiencia con el Rey de Oussouye, Sibiloumbaye Diédhiou, guardián de las tradiciones Diola desde 2000.">Un moment rare. Audience avec le Roi d'Oussouye, Sibiloumbaye Diédhiou, gardien des traditions Diolas depuis 2000.</p>
-<p><b data-fr="Durée :" data-en="Duration:" data-es="Duración:">Durée :</b> <span data-fr="Demi-journée" data-en="Half day" data-es="Medio día">Demi-journée</span><br><b data-fr="Inclus :" data-en="Included:" data-es="Incluido:">Inclus :</b> <span data-fr="Transport + Guide + Don traditionnel pour la cour royale" data-en="Transport + Guide + Traditional gift for the royal court" data-es="Transporte + Guía + Donativo tradicional para la corte real">Transport + Guide + Don traditionnel pour la cour royale</span><br><b data-fr="Important :" data-en="Important:" data-es="Importante:">Important :</b> <span data-fr="Ne pas porter de rouge. Le rouge est réservé au Roi. Photos uniquement avec son autorisation." data-en="Do not wear red. Red is reserved for the King. Photos only with his permission." data-es="No vestir de rojo. El rojo está reservado al Rey. Fotos solo con su permiso.">Ne pas porter de rouge. Le rouge est réservé au Roi. Photos uniquement avec son autorisation.</span></p>
-<div class="price" data-fr="Prix selon le groupe - Demandez sur WhatsApp" data-en="Price depends on group - Ask on WhatsApp" data-es="Precio según el grupo - Pregunta por WhatsApp">Prix selon le groupe - Demandez sur WhatsApp</div>
-<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20je%20veux%20la%20visite%20VIP%20Roi"><span data-fr="Demander le prix" data-en="Ask for price" data-es="Pedir precio">Demander le prix</span></a>
-</div>
+  <article class="tour rv">
+    <div class="num">02</div>
+    <div>
+      <span class="badge" data-i="t2_dur"></span>
+      <h3 data-i="t2_h"></h3>
+      <ul>
+        <li>Île d'Elinkine — <small data-i="t2_a"></small></li>
+        <li data-i="t2_b"></li>
+        <li>Île Oubliée d'Eloubalire</li>
+        <li data-i="t2_c"></li>
+        <li data-i="t2_d"></li>
+        <li>Île de Carabane — <small data-i="t2_e"></small></li>
+      </ul>
+    </div>
+    <div class="price">
+      <div class="row"><span class="who" data-i="adult"></span><div><span class="eur">65€</span><span class="fc">42 500 FCFA</span></div></div>
+      <div class="row"><span class="who" data-i="teen"></span><div><span class="eur">50€</span><span class="fc">32 500 FCFA</span></div></div>
+      <p class="inc">✓ <span data-i="t2_inc"></span></p>
+      <a class="btn wa" data-wa="t2" target="_blank" rel="noopener" data-i="book_tour"></a>
+    </div>
+  </article>
+</div></section>
 
-<div class="card">
-<h2 data-fr="🚀 Autres aventures" data-en="🚀 Other adventures" data-es="🚀 Otras aventuras">🚀 Autres aventures</h2>
-<p>• <span data-fr="Poterie des femmes Diolas" data-en="Diola women's pottery" data-es="Alfarería de las mujeres Diola">Poterie des femmes Diolas</span><br>• <span data-fr="Musée Diola de Mlomp, en banco" data-en="Diola Museum of Mlomp, in banco" data-es="Museo Diola de Mlomp, en banco">Musée Diola de Mlomp, en banco</span><br>• <span data-fr="Pointe Saint Georges, escalade 25m pour voir les lamantins" data-en="Pointe Saint Georges, 25m climb to see manatees" data-es="Pointe Saint Georges, escalada de 25m para ver manatíes">Pointe Saint Georges, escalade 25m pour voir les lamantins</span><br>• Quad, Jet Ski, 4x4<br>• <span data-fr="Manger local, pas cher, pas pour touristes" data-en="Eat local, cheap, not for tourists" data-es="Comer local, barato, no para turistas">Manger local, pas cher, pas pour touristes</span></p>
-</div>
+<section class="vip" id="vip"><div class="wrap grid">
+  <div class="rv ph tag" data-tag="Sibiloumbaye Diédhiou"><img src="photo-roi.jpeg" alt="Le Roi d'Oussouye" onerror="this.remove()"></div>
+  <div class="rv">
+    <div class="eyebrow">👑 VIP</div>
+    <h2><span data-i="vip_h1"></span> <em data-i="vip_h2"></em></h2>
+    <p class="lead" data-i="vip_p" style="color:#e4d3b3"></p>
+    <dl>
+      <div><dt data-i="dur_l"></dt><dd data-i="vip_dur"></dd></div>
+      <div><dt data-i="inc_l"></dt><dd data-i="vip_inc"></dd></div>
+      <div><dt data-i="price_l"></dt><dd data-i="vip_price"></dd></div>
+    </dl>
+    <div class="warn"><i></i><div><b data-i="imp_l"></b> <span data-i="vip_warn"></span></div></div>
+    <a class="btn gold" data-wa="t3" target="_blank" rel="noopener" data-i="ask_price"></a>
+  </div>
+</div></section>
 
-<div class="card">
-<h2 data-fr="📸 Avec mes voyageurs" data-en="📸 With my travellers" data-es="📸 Con mis viajeros">📸 Avec mes voyageurs</h2>
-<div class="gallery">
-<img src="photo-1.jpeg" alt="Cap Aventure">
-<img src="photo-2.jpeg" alt="Cap Aventure">
-<img src="photo-3.jpeg" alt="Cap Aventure">
-<img src="photo-4.png" alt="Cap Aventure">
-</div>
-<p style="margin-top:10px;" data-fr="On rit beaucoup pendant mes visites - Ibou" data-en="We laugh a lot during my tours - Ibou" data-es="Nos reímos mucho durante mis excursiones - Ibou">On rit beaucoup pendant mes visites - Ibou</p>
-</div>
+<section id="autres"><div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="o_eye"></div><h2 data-i="o_h"></h2></div>
+  <div class="adv rv">
+    <div class="tile"><em>🏺</em><span data-i="o1"></span></div>
+    <div class="tile"><em>🏛️</em><span data-i="o2"></span></div>
+    <div class="tile"><em>🌅</em><span data-i="o3"></span></div>
+    <div class="tile"><em>🏍️</em><span>Quad · Jet Ski · 4x4</span></div>
+    <div class="tile"><em>🍲</em><span data-i="o5"></span></div>
+  </div>
+</div></section>
 
-<div class="card">
-<h2 data-fr="ℹ️ Infos pratiques" data-en="ℹ️ Practical info" data-es="ℹ️ Información práctica">ℹ️ Infos pratiques</h2>
-<p><b data-fr="Saison :" data-en="Season:" data-es="Temporada:">Saison :</b> <span data-fr="18 octobre à mi-mai" data-en="18 October to mid-May" data-es="18 de octubre a mediados de mayo">18 octobre à mi-mai</span><br><b data-fr="Familles :" data-en="Families:" data-es="Familias:">Familles :</b> <span data-fr="Je peux adapter pour enfants et personnes âgées" data-en="I can adapt for children and elderly" data-es="Puedo adaptar para niños y personas mayores">Je peux adapter pour enfants et personnes âgées</span><br><b data-fr="Sécurité :" data-en="Safety:" data-es="Seguridad:">Sécurité :</b> <span data-fr="Numéro d'urgence joignable. En 7 ans, jamais de problème grave." data-en="Emergency number available. In 7 years, never a serious problem." data-es="Número de emergencia disponible. En 7 años, nunca un problema grave.">Numéro d'urgence joignable. En 7 ans, jamais de problème grave.</span><br><b data-fr="Réservation :" data-en="Booking:" data-es="Reserva:">Réservation :</b> <span data-fr="Acompte pour bloquer voiture + pirogue. Par virement, Wave ou Orange Money." data-en="Deposit to book car + pirogue. By transfer, Wave or Orange Money." data-es="Anticipo para reservar coche + piragua. Por transferencia, Wave u Orange Money.">Acompte pour bloquer voiture + pirogue. Par virement, Wave ou Orange Money.</span></p>
-</div>
-</section>
+<section id="galerie" style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="g_eye"></div><h2 data-i="g_h"></h2></div>
+  <div class="gal rv" id="gal">
+    <figure><img src="photo-2.jpeg" alt="Cap Aventure" loading="lazy" onerror="this.remove()"></figure>
+    <figure><img src="photo-3.jpeg" alt="Cap Aventure" loading="lazy" onerror="this.remove()"></figure>
+    <figure><img src="photo-4.png" alt="Cap Aventure" loading="lazy" onerror="this.remove()"></figure>
+    <figure><img src="photo-1.jpeg" alt="Cap Aventure" loading="lazy" onerror="this.remove()"></figure>
+  </div>
+  <p class="quote rv" data-i="g_q"></p>
+</div></section>
 
-<footer>
-<h3>CAP AVENTURE</h3>
-<p>WhatsApp : +221 77 620 71 88</p>
-<br>
-<div class="social">
-<!-- 👇 METS LES VRAIS LIENS ICI -->
-<a href="https://instagram.com/TON_INSTAGRAM_ICI" target="_blank">Instagram</a> |
-<a href="https://facebook.com/TON_FACEBOOK_ICI" target="_blank">Facebook</a> |
-<a href="https://wa.me/221776207188" target="_blank">WhatsApp</a>
-</div>
-<p style="margin-top:15px; font-size:13px;">© 2027 Cap Aventure - Casamance, Sénégal</p>
-</footer>
+<section id="infos" style="padding-top:20px"><div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="i_eye"></div><h2 data-i="i_h"></h2></div>
+  <div class="info rv">
+    <div><em>☀️</em><h3 data-i="i1h"></h3><p data-i="i1p"></p></div>
+    <div><em>👨‍👩‍👧</em><h3 data-i="i2h"></h3><p data-i="i2p"></p></div>
+    <div><em>🛟</em><h3 data-i="i3h"></h3><p data-i="i3p"></p></div>
+    <div><em>💳</em><h3 data-i="i4h"></h3><p data-i="i4p"></p><div class="pay"><span>Virement</span><span>Wave</span><span>Orange Money</span></div></div>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap rv">
+  <div class="eyebrow" data-i="f_eye"></div>
+  <h2 data-i="f_h"></h2>
+  <p class="lead" data-i="f_p"></p>
+  <div class="cta"><a class="btn wa" data-wa="hello" target="_blank" rel="noopener">📲 <span data-i="book_wa"></span></a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b style="color:#fff;font-family:var(--serif);font-size:18px">CAP AVENTURE</b><br>WhatsApp : +221 77 620 71 88</div>
+  <div class="soc">
+    <a href="https://instagram.com/TON_INSTAGRAM_ICI" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://facebook.com/TON_FACEBOOK_ICI" target="_blank" rel="noopener">Facebook</a>
+    <a data-wa="hello" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div>© 2027 Cap Aventure — Casamance, Sénégal</div>
+</div></footer>
+
+<a class="fab" data-wa="hello" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.2.6 4.3 1.7 6.2L3 29l7.5-2c1.8 1 3.800 1.500 5.900 1.500 6.900 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.900c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.300 10.300 0 1 1 9.200 5.200zm5.700-7.700c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.400 8.400 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.400-1.200 1.200-1.200 2.900s1.200 3.400 1.400 3.600c.2.200 2.400 3.700 5.800 5.100 2.100.9 3 1 4 .8.600-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500l-.6-.4z"/></svg></a>
+
+<div class="lb" id="lb"><img alt=""></div>
 
 <script>
+const PHONE="221776207188";
+const T={
+fr:{n_about:"Qui je suis",n_tours:"Visites",n_vip:"VIP Roi",n_gal:"Galerie",n_info:"Infos",book_short:"Réserver",
+hero_eyebrow:"Guide local · Ziguinchor — Cap Skirring",hero_by:"par Ibou Khalil",
+hero_lead:"Pirogues, îles oubliées, traditions diolas et une audience chez le Roi d'Oussouye. La Casamance, vue de l'intérieur, avec 7 ans d'expérience.",
+book_wa:"Réserver sur WhatsApp",see_tours:"Voir les visites",
+st1:"ans d'expérience",st2:"visites signature",st3:"nationalités accueillies",st4:"problème grave en 7 ans",
+about_eye:"Qui je suis",about_h:"Ibou Khalil, votre guide en Casamance.",
+about_p:"Je m'appelle Ibou Khalil. Je suis guide à Ziguinchor — Cap Skirring, en Casamance. Ça fait 7 ans que je fais découvrir ma région aux touristes.",
+lang_l:"Langues",lang_v:"Français, Wolof. Je me débrouille en anglais.",cli_l:"Clients",cli_v:"Français, Belges, Anglais, Espagnols. Beaucoup reviennent pour une 2ème visite.",loc_l:"Base",
+t_eye:"Les visites",t_h:"Choisissez votre aventure.",adult:"Adulte",child:"Enfant",teen:"Adolescent / Enfant",book_tour:"Réserver cette visite",
+t1_dur:"Demi-journée",t1_h:"Les 3 Îles",t1_inc:"Inclus : transport voiture + pirogue",
+t2_dur:"Journée complète",t2_h:"Les Îles Oubliées",t2_a:"plus grand port de pêche de Basse Casamance",t2_b:"Île des Oiseaux",t2_c:"Visite chez le Roi d'Oussouye",t2_d:"Transformation des noix de cajou",t2_e:"premier comptoir d'Afrique de l'Ouest",t2_inc:"Inclus : repas + transport voiture + pirogue",
+vip_h1:"Audience chez le",vip_h2:"Roi d'Oussouye",vip_p:"Un moment rare. Audience avec le Roi d'Oussouye, Sibiloumbaye Diédhiou, gardien des traditions Diolas depuis 2000.",
+dur_l:"Durée",inc_l:"Inclus",price_l:"Tarif",vip_dur:"Demi-journée",vip_inc:"Transport + guide + don traditionnel pour la cour royale",vip_price:"Selon le groupe — demandez sur WhatsApp",imp_l:"Important :",vip_warn:"Ne pas porter de rouge, le rouge est réservé au Roi. Photos uniquement avec son autorisation.",ask_price:"Demander le prix",
+o_eye:"Et aussi",o_h:"Autres aventures",o1:"Poterie des femmes Diolas",o2:"Musée Diola de Mlomp, en banco",o3:"Pointe Saint Georges : escalade de 25 m pour voir les lamantins",o5:"Manger local, pas cher, pas pour touristes",
+g_eye:"Galerie",g_h:"Avec mes voyageurs",g_q:"« On rit beaucoup pendant mes visites. » — Ibou",
+i_eye:"Avant de partir",i_h:"Infos pratiques",i1h:"Saison",i1p:"Du 18 octobre à mi-mai.",i2h:"Familles",i2p:"Je peux adapter les visites pour les enfants et les personnes âgées.",i3h:"Sécurité",i3p:"Numéro d'urgence joignable. En 7 ans, jamais de problème grave.",i4h:"Réservation",i4p:"Acompte pour bloquer voiture + pirogue.",
+f_eye:"Prêt à partir ?",f_h:"La Casamance vous attend.",f_p:"Écrivez-moi sur WhatsApp : dates, nombre de personnes, envies. Je vous réponds avec un programme sur mesure.",
+wa_hello:"Bonjour Cap Aventure, je veux réserver",wa_t1:"Bonjour, je veux la visite Les 3 Îles",wa_t2:"Bonjour, je veux la visite Îles Oubliées",wa_t3:"Bonjour, je veux la visite VIP Roi"},
+en:{n_about:"About",n_tours:"Tours",n_vip:"VIP King",n_gal:"Gallery",n_info:"Info",book_short:"Book",
+hero_eyebrow:"Local guide · Ziguinchor — Cap Skirring",hero_by:"by Ibou Khalil",
+hero_lead:"Pirogues, forgotten islands, Diola traditions and an audience with the King of Oussouye. Casamance from the inside, with 7 years of experience.",
+book_wa:"Book on WhatsApp",see_tours:"See the tours",
+st1:"years of experience",st2:"signature tours",st3:"nationalities welcomed",st4:"serious problem in 7 years",
+about_eye:"About me",about_h:"Ibou Khalil, your guide in Casamance.",
+about_p:"My name is Ibou Khalil. I am a guide in Ziguinchor — Cap Skirring, in Casamance. I have been showing tourists my region for 7 years.",
+lang_l:"Languages",lang_v:"French, Wolof. I manage in English.",cli_l:"Clients",cli_v:"French, Belgian, English, Spanish. Many come back for a 2nd visit.",loc_l:"Based in",
+t_eye:"The tours",t_h:"Choose your adventure.",adult:"Adult",child:"Child",teen:"Teen / Child",book_tour:"Book this tour",
+t1_dur:"Half day",t1_h:"The 3 Islands",t1_inc:"Included: car transport + pirogue",
+t2_dur:"Full day",t2_h:"The Forgotten Islands",t2_a:"biggest fishing port in Lower Casamance",t2_b:"Bird Island",t2_c:"Visit to the King of Oussouye",t2_d:"Cashew nut processing",t2_e:"first trading post in West Africa",t2_inc:"Included: food + car transport + pirogue",
+vip_h1:"Audience with the",vip_h2:"King of Oussouye",vip_p:"A rare moment. Audience with the King of Oussouye, Sibiloumbaye Diédhiou, guardian of Diola traditions since 2000.",
+dur_l:"Duration",inc_l:"Included",price_l:"Price",vip_dur:"Half day",vip_inc:"Transport + guide + traditional gift for the royal court",vip_price:"Depends on the group — ask on WhatsApp",imp_l:"Important:",vip_warn:"Do not wear red, red is reserved for the King. Photos only with his permission.",ask_price:"Ask for price",
+o_eye:"And also",o_h:"Other adventures",o1:"Diola women's pottery",o2:"Diola Museum of Mlomp, in banco",o3:"Pointe Saint Georges: 25 m climb to see manatees",o5:"Eat local, cheap, not for tourists",
+g_eye:"Gallery",g_h:"With my travellers",g_q:"“We laugh a lot during my tours.” — Ibou",
+i_eye:"Before you go",i_h:"Practical info",i1h:"Season",i1p:"18 October to mid-May.",i2h:"Families",i2p:"I can adapt the tours for children and the elderly.",i3h:"Safety",i3p:"Emergency number available. In 7 years, never a serious problem.",i4h:"Booking",i4p:"Deposit to book car + pirogue.",
+f_eye:"Ready to go?",f_h:"Casamance is waiting.",f_p:"Message me on WhatsApp: dates, group size, wishes. I will reply with a tailor-made plan.",
+wa_hello:"Hello Cap Aventure, I would like to book",wa_t1:"Hello, I would like the 3 Islands tour",wa_t2:"Hello, I would like the Forgotten Islands tour",wa_t3:"Hello, I would like the VIP King tour"},
+es:{n_about:"Quién soy",n_tours:"Excursiones",n_vip:"VIP Rey",n_gal:"Galería",n_info:"Info",book_short:"Reservar",
+hero_eyebrow:"Guía local · Ziguinchor — Cap Skirring",hero_by:"por Ibou Khalil",
+hero_lead:"Piraguas, islas olvidadas, tradiciones diola y una audiencia con el Rey de Oussouye. Casamance desde dentro, con 7 años de experiencia.",
+book_wa:"Reservar por WhatsApp",see_tours:"Ver las excursiones",
+st1:"años de experiencia",st2:"excursiones estrella",st3:"nacionalidades acogidas",st4:"problema grave en 7 años",
+about_eye:"Quién soy",about_h:"Ibou Khalil, tu guía en Casamance.",
+about_p:"Me llamo Ibou Khalil. Soy guía en Ziguinchor — Cap Skirring, en Casamance. Llevo 7 años mostrando mi región a los turistas.",
+lang_l:"Idiomas",lang_v:"Francés, Wolof. Me defiendo en inglés.",cli_l:"Clientes",cli_v:"Franceses, Belgas, Ingleses, Españoles. Muchos vuelven para una 2ª visita.",loc_l:"Base",
+t_eye:"Las excursiones",t_h:"Elige tu aventura.",adult:"Adulto",child:"Niño",teen:"Adolescente / Niño",book_tour:"Reservar esta excursión",
+t1_dur:"Medio día",t1_h:"Las 3 Islas",t1_inc:"Incluido: transporte en coche + piragua",
+t2_dur:"Día completo",t2_h:"Las Islas Olvidadas",t2_a:"el puerto pesquero más grande de la Baja Casamance",t2_b:"Isla de los Pájaros",t2_c:"Visita al Rey de Oussouye",t2_d:"Transformación de anacardos",t2_e:"primer mostrador de África Occidental",t2_inc:"Incluido: comida + transporte en coche + piragua",
+vip_h1:"Audiencia con el",vip_h2:"Rey de Oussouye",vip_p:"Un momento único. Audiencia con el Rey de Oussouye, Sibiloumbaye Diédhiou, guardián de las tradiciones Diola desde 2000.",
+dur_l:"Duración",inc_l:"Incluido",price_l:"Precio",vip_dur:"Medio día",vip_inc:"Transporte + guía + donativo tradicional para la corte real",vip_price:"Según el grupo — pregunta por WhatsApp",imp_l:"Importante:",vip_warn:"No vestir de rojo, el rojo está reservado al Rey. Fotos solo con su permiso.",ask_price:"Pedir precio",
+o_eye:"Y también",o_h:"Otras aventuras",o1:"Alfarería de las mujeres Diola",o2:"Museo Diola de Mlomp, en banco",o3:"Pointe Saint Georges: escalada de 25 m para ver manatíes",o5:"Comer local, barato, no para turistas",
+g_eye:"Galería",g_h:"Con mis viajeros",g_q:"«Nos reímos mucho durante mis excursiones.» — Ibou",
+i_eye:"Antes de viajar",i_h:"Información práctica",i1h:"Temporada",i1p:"Del 18 de octubre a mediados de mayo.",i2h:"Familias",i2p:"Puedo adaptar las excursiones para niños y personas mayores.",i3h:"Seguridad",i3p:"Número de emergencia disponible. En 7 años, nunca un problema grave.",i4h:"Reserva",i4p:"Anticipo para reservar coche + piragua.",
+f_eye:"¿Listo para partir?",f_h:"Casamance te espera.",f_p:"Escríbeme por WhatsApp: fechas, número de personas, deseos. Te respondo con un programa a medida.",
+wa_hello:"Hola Cap Aventure, quiero reservar",wa_t1:"Hola, quiero la excursión Las 3 Islas",wa_t2:"Hola, quiero la excursión Islas Olvidadas",wa_t3:"Hola, quiero la excursión VIP Rey"}
+};
 function setLang(l){
-  document.querySelectorAll('[data-fr]').forEach(el=>{
-    if(el.dataset[l]) el.textContent = el.dataset[l];
-  });
-  document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));
-  document.getElementById('btn-'+l).classList.add('active');
+  const d=T[l]||T.fr;
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-i]').forEach(e=>{if(d[e.dataset.i]!==undefined)e.textContent=d[e.dataset.i]});
+  document.querySelectorAll('[data-wa]').forEach(a=>a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(d['wa_'+a.dataset.wa]));
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  try{localStorage.setItem('ca_lang',l)}catch(e){}
 }
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let init='fr';try{init=localStorage.getItem('ca_lang')||''}catch(e){}
+if(!T[init]){const n=(navigator.language||'fr').slice(0,2);init=T[n]?n:'fr'}
+setLang(init);
+
+// réseaux sociaux : cacher tant que les liens ne sont pas renseignés
+document.querySelectorAll('.soc a[href*="TON_"]').forEach(a=>a.style.display='none');
+
+// marquee
+const places=["Île des Tam-Tam","Île au Miel","Île des Féticheurs","Elinkine","Île des Oiseaux","Eloubalire","Carabane","Oussouye","Mlomp","Pointe Saint Georges","Cap Skirring","Ziguinchor"];
+const mq=document.getElementById('mq');mq.innerHTML=[...places,...places].map(p=>p+' <i>✦</i>').join(' ');
+
+// nav
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
+// counters
+document.querySelectorAll('[data-count]').forEach(el=>{const n=+el.dataset.count;let s=null;
+  const step=t=>{s=s||t;const p=Math.min((t-s)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};
+  setTimeout(()=>requestAnimationFrame(step),400)});
+
+// lightbox
+const lb=document.getElementById('lb');
+document.querySelectorAll('#gal figure').forEach(f=>f.onclick=()=>{const i=f.querySelector('img');if(!i)return;lb.firstElementChild.src=i.src;lb.classList.add('on')});
+lb.onclick=()=>lb.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 </script>
 </body>
 </html>
