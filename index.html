@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAP AVENTURE - Guide en Casamance</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background:#fff8ec; color:#222; line-height:1.6; }
+header { background:#0a7a42; color:white; padding:20px 15px; text-align:center; }
+header h1 { font-size:38px; letter-spacing:2px; }
+.lang { margin-top:12px; }
+.lang button { background:white; color:#0a7a42; border:none; padding:8px 16px; margin:0 3px; border-radius:20px; font-weight:bold; cursor:pointer; }
+.lang button.active { background:#ff7a00; color:white; }
+.hero { text-align:center; padding:20px 15px; }
+.hero img { width:100%; max-width:800px; border-radius:15px; }
+.btn { display:inline-block; background:#25D366; color:white; padding:15px 25px; border-radius:50px; text-decoration:none; font-weight:bold; font-size:18px; margin:10px 5px; }
+.btn-orange { background:#ff7a00; }
+section { max-width:800px; margin:0 auto; padding:20px 15px; }
+.card { background:white; border-radius:15px; padding:20px; margin-bottom:20px; box-shadow:0 2px 10px rgba(0,0,0,0.08); }
+.card h2 { color:#0a7a42; margin-bottom:10px; }
+.price { background:#fff3d6; padding:12px; border-radius:10px; font-weight:bold; margin-top:10px; }
+.gallery { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.gallery img { width:100%; border-radius:12px; height:180px; object-fit:cover; }
+footer { background:#111; color:white; text-align:center; padding:25px 15px; }
+.social a { color:white; margin:0 10px; text-decoration:none; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>CAP AVENTURE</h1>
+<p data-fr="Par Ibou Khalil - Guide local en Casamance" data-en="By Ibou Khalil - Local guide in Casamance" data-es="Por Ibou Khalil - Guía local en Casamance">Par Ibou Khalil - Guide local en Casamance</p>
+<p data-fr="Ziguinchor - Cap Skirring - 7 ans d'expérience" data-en="Ziguinchor - Cap Skirring - 7 years of experience" data-es="Ziguinchor - Cap Skirring - 7 años de experiencia">Ziguinchor - Cap Skirring - 7 ans d'expérience</p>
+<div class="lang">
+<button onclick="setLang('fr')" id="btn-fr" class="active">FR 🇫🇷</button>
+<button onclick="setLang('en')" id="btn-en">EN 🇬🇧</button>
+<button onclick="setLang('es')" id="btn-es">ES 🇪🇸</button>
+</div>
+</header>
+
+<div class="hero">
+<img src="photo-quad-plage.jpg" alt="Cap Aventure">
+<br>
+<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20Cap%20Aventure%2C%20je%20veux%20r%C3%A9server">📲 <span data-fr="Réserver sur WhatsApp" data-en="Book on WhatsApp" data-es="Reservar por WhatsApp">Réserver sur WhatsApp</span></a>
+<a class="btn btn-orange" href="#visites"><span data-fr="Voir les visites" data-en="See the tours" data-es="Ver las excursiones">Voir les visites</span></a>
+</div>
+
+<section>
+<div class="card">
+<h2 data-fr="Qui je suis" data-en="Who I am" data-es="Quién soy">Qui je suis</h2>
+<p data-fr="Je m'appelle Ibou Khalil. Je suis guide à Ziguinchor - Cap Skirring, en Casamance. Ça fait 7 ans que je fais découvrir ma région aux touristes." data-en="My name is Ibou Khalil. I am a guide in Ziguinchor - Cap Skirring, in Casamance. I have been showing tourists my region for 7 years." data-es="Me llamo Ibou Khalil. Soy guía en Ziguinchor - Cap Skirring, en Casamance. Llevo 7 años mostrando mi región a los turistas.">Je m'appelle Ibou Khalil. Je suis guide à Ziguinchor - Cap Skirring, en Casamance. Ça fait 7 ans que je fais découvrir ma région aux touristes.</p>
+<p><b data-fr="Langues :" data-en="Languages:" data-es="Idiomas:">Langues :</b> <span data-fr="Français, Wolof. Je me débrouille en anglais." data-en="French, Wolof. I manage in English." data-es="Francés, Wolof. Me defiendo en inglés.">Français, Wolof. Je me débrouille en anglais.</span></p>
+<p><b data-fr="Clients :" data-en="Clients:" data-es="Clientes:">Clients :</b> <span data-fr="Français, Belges, Anglais, Espagnols. Beaucoup reviennent pour une 2ème visite." data-en="French, Belgian, English, Spanish. Many come back for a 2nd visit." data-es="Franceses, Belgas, Ingleses, Españoles. Muchos vuelven para una 2ª visita.">Français, Belges, Anglais, Espagnols. Beaucoup reviennent pour une 2ème visite.</span></p>
+</div>
+
+<div class="card" id="visites">
+<h2 data-fr="🌴 VISITE 1 - Les 3 Îles - Demi-journée" data-en="🌴 TOUR 1 - The 3 Islands - Half day" data-es="🌴 EXCURSIÓN 1 - Las 3 Islas - Medio día">🌴 VISITE 1 - Les 3 Îles - Demi-journée</h2>
+<p>• Île des Tam-Tam<br>• Île au Miel - Wendaye<br>• Île des Féticheurs</p>
+<div class="price">Adulte / Adult / Adulto : 55€ / 36 000 FCFA<br><span data-fr="Enfant :" data-en="Child:" data-es="Niño:">Enfant :</span> 45€ / 29 500 FCFA<br><span data-fr="Inclus : Transport voiture + Pirogue" data-en="Included: Car transport + Pirogue" data-es="Incluido: Transporte en coche + Piragua">Inclus : Transport voiture + Pirogue</span></div>
+<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20je%20veux%20la%20visite%20Les%203%20Iles"><span data-fr="Réserver cette visite" data-en="Book this tour" data-es="Reservar esta excursión">Réserver cette visite</span></a>
+</div>
+
+<div class="card">
+<h2 data-fr="🏝️ VISITE 2 - Les Îles Oubliées - Journée complète" data-en="🏝️ TOUR 2 - The Forgotten Islands - Full day" data-es="🏝️ EXCURSIÓN 2 - Las Islas Olvidadas - Día completo">🏝️ VISITE 2 - Les Îles Oubliées - Journée complète</h2>
+<p>• Île d'Elinkine, <span data-fr="plus grand port de pêche de Basse Casamance" data-en="biggest fishing port in Lower Casamance" data-es="el puerto pesquero más grande de la Baja Casamance">plus grand port de pêche de Basse Casamance</span><br>• Île des Oiseaux / Bird Island / Isla de los Pájaros<br>• Île Oubliée d'Eloubalire<br>• <span data-fr="Visite chez le Roi d'Oussouye" data-en="Visit to the King of Oussouye" data-es="Visita al Rey de Oussouye">Visite chez le Roi d'Oussouye</span><br>• <span data-fr="Transformation des noix de cajou" data-en="Cashew nut processing" data-es="Transformación de anacardos">Transformation des noix de cajou</span><br>• Île de Carabane, <span data-fr="premier comptoir d'Afrique de l'Ouest" data-en="first trading post in West Africa" data-es="primer mostrador de África Occidental">premier comptoir d'Afrique de l'Ouest</span></p>
+<div class="price">Adulte / Adult / Adulto : 65€ / 42 500 FCFA<br><span data-fr="Adolescent / Enfant :" data-en="Teen / Child:" data-es="Adolescente / Niño:">Adolescent / Enfant :</span> 50€ / 32 500 FCFA<br><span data-fr="Inclus : Manger + Transport voiture + Pirogue" data-en="Included: Food + Car transport + Pirogue" data-es="Incluido: Comida + Transporte en coche + Piragua">Inclus : Manger + Transport voiture + Pirogue</span></div>
+<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20je%20veux%20la%20visite%20Iles%20Oubliees"><span data-fr="Réserver cette visite" data-en="Book this tour" data-es="Reservar esta excursión">Réserver cette visite</span></a>
+</div>
+
+<div class="card">
+<h2 data-fr="👑 VISITE 3 - VIP - Audience chez le Roi d'Oussouye" data-en="👑 TOUR 3 - VIP - Audience with the King of Oussouye" data-es="👑 EXCURSIÓN 3 - VIP - Audiencia con el Rey de Oussouye">👑 VISITE 3 - VIP - Audience chez le Roi d'Oussouye</h2>
+<img src="photo-roi.jpg" style="width:100%; border-radius:12px; margin-bottom:10px;">
+<p data-fr="Un moment rare. Audience avec le Roi d'Oussouye, Sibiloumbaye Diédhiou, gardien des traditions Diolas depuis 2000." data-en="A rare moment. Audience with the King of Oussouye, Sibiloumbaye Diédhiou, guardian of Diola traditions since 2000." data-es="Un momento único. Audiencia con el Rey de Oussouye, Sibiloumbaye Diédhiou, guardián de las tradiciones Diola desde 2000.">Un moment rare. Audience avec le Roi d'Oussouye, Sibiloumbaye Diédhiou, gardien des traditions Diolas depuis 2000.</p>
+<p><b data-fr="Durée :" data-en="Duration:" data-es="Duración:">Durée :</b> <span data-fr="Demi-journée" data-en="Half day" data-es="Medio día">Demi-journée</span><br><b data-fr="Inclus :" data-en="Included:" data-es="Incluido:">Inclus :</b> <span data-fr="Transport + Guide + Don traditionnel pour la cour royale" data-en="Transport + Guide + Traditional gift for the royal court" data-es="Transporte + Guía + Donativo tradicional para la corte real">Transport + Guide + Don traditionnel pour la cour royale</span><br><b data-fr="Important :" data-en="Important:" data-es="Importante:">Important :</b> <span data-fr="Ne pas porter de rouge. Le rouge est réservé au Roi. Photos uniquement avec son autorisation." data-en="Do not wear red. Red is reserved for the King. Photos only with his permission." data-es="No vestir de rojo. El rojo está reservado al Rey. Fotos solo con su permiso.">Ne pas porter de rouge. Le rouge est réservé au Roi. Photos uniquement avec son autorisation.</span></p>
+<div class="price" data-fr="Prix selon le groupe - Demandez sur WhatsApp" data-en="Price depends on group - Ask on WhatsApp" data-es="Precio según el grupo - Pregunta por WhatsApp">Prix selon le groupe - Demandez sur WhatsApp</div>
+<a class="btn" href="https://wa.me/221776207188?text=Bonjour%20je%20veux%20la%20visite%20VIP%20Roi"><span data-fr="Demander le prix" data-en="Ask for price" data-es="Pedir precio">Demander le prix</span></a>
+</div>
+
+<div class="card">
+<h2 data-fr="🚀 Autres aventures" data-en="🚀 Other adventures" data-es="🚀 Otras aventuras">🚀 Autres aventures</h2>
+<p>• <span data-fr="Poterie des femmes Diolas" data-en="Diola women's pottery" data-es="Alfarería de las mujeres Diola">Poterie des femmes Diolas</span><br>• <span data-fr="Musée Diola de Mlomp, en banco" data-en="Diola Museum of Mlomp, in banco" data-es="Museo Diola de Mlomp, en banco">Musée Diola de Mlomp, en banco</span><br>• <span data-fr="Pointe Saint Georges, escalade 25m pour voir les lamantins" data-en="Pointe Saint Georges, 25m climb to see manatees" data-es="Pointe Saint Georges, escalada de 25m para ver manatíes">Pointe Saint Georges, escalade 25m pour voir les lamantins</span><br>• Quad, Jet Ski, 4x4<br>• <span data-fr="Manger local, pas cher, pas pour touristes" data-en="Eat local, cheap, not for tourists" data-es="Comer local, barato, no para turistas">Manger local, pas cher, pas pour touristes</span></p>
+</div>
+
+<div class="card">
+<h2 data-fr="📸 Avec mes voyageurs" data-en="📸 With my travellers" data-es="📸 Con mis viajeros">📸 Avec mes voyageurs</h2>
+<div class="gallery">
+<img src="photo-1.jpg" alt="Cap Aventure">
+<img src="photo-2.jpg" alt="Cap Aventure">
+<img src="photo-3.jpg" alt="Cap Aventure">
+<img src="photo-4.jpg" alt="Cap Aventure">
+</div>
+<p style="margin-top:10px;" data-fr="On rit beaucoup pendant mes visites - Ibou" data-en="We laugh a lot during my tours - Ibou" data-es="Nos reímos mucho durante mis excursiones - Ibou">On rit beaucoup pendant mes visites - Ibou</p>
+</div>
+
+<div class="card">
+<h2 data-fr="ℹ️ Infos pratiques" data-en="ℹ️ Practical info" data-es="ℹ️ Información práctica">ℹ️ Infos pratiques</h2>
+<p><b data-fr="Saison :" data-en="Season:" data-es="Temporada:">Saison :</b> <span data-fr="18 octobre à mi-mai" data-en="18 October to mid-May" data-es="18 de octubre a mediados de mayo">18 octobre à mi-mai</span><br><b data-fr="Familles :" data-en="Families:" data-es="Familias:">Familles :</b> <span data-fr="Je peux adapter pour enfants et personnes âgées" data-en="I can adapt for children and elderly" data-es="Puedo adaptar para niños y personas mayores">Je peux adapter pour enfants et personnes âgées</span><br><b data-fr="Sécurité :" data-en="Safety:" data-es="Seguridad:">Sécurité :</b> <span data-fr="Numéro d'urgence joignable. En 7 ans, jamais de problème grave." data-en="Emergency number available. In 7 years, never a serious problem." data-es="Número de emergencia disponible. En 7 años, nunca un problema grave.">Numéro d'urgence joignable. En 7 ans, jamais de problème grave.</span><br><b data-fr="Réservation :" data-en="Booking:" data-es="Reserva:">Réservation :</b> <span data-fr="Acompte pour bloquer voiture + pirogue. Par virement, Wave ou Orange Money." data-en="Deposit to book car + pirogue. By transfer, Wave or Orange Money." data-es="Anticipo para reservar coche + piragua. Por transferencia, Wave u Orange Money.">Acompte pour bloquer voiture + pirogue. Par virement, Wave ou Orange Money.</span></p>
+</div>
+</section>
+
+<footer>
+<h3>CAP AVENTURE</h3>
+<p>WhatsApp : +221 77 620 71 88</p>
+<br>
+<div class="social">
+<!-- 👇 METS LES VRAIS LIENS ICI -->
+<a href="https://instagram.com/TON_INSTAGRAM_ICI" target="_blank">Instagram</a> |
+<a href="https://facebook.com/TON_FACEBOOK_ICI" target="_blank">Facebook</a> |
+<a href="https://wa.me/221776207188" target="_blank">WhatsApp</a>
+</div>
+<p style="margin-top:15px; font-size:13px;">© 2027 Cap Aventure - Casamance, Sénégal</p>
+</footer>
+
+<script>
+function setLang(l){
+  document.querySelectorAll('[data-fr]').forEach(el=>{
+    if(el.dataset[l]) el.textContent = el.dataset[l];
+  });
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));
+  document.getElementById('btn-'+l).classList.add('active');
+}
+</script>
+</body>
+</html>
